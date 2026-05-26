@@ -1,0 +1,48 @@
+# =============================================================
+#  .gitignore — TrashKara
+# =============================================================
+
+# ── WAJIB: Jangan pernah commit file ini! ─────────────────────
+.env
+
+# ── Model files (besar, taruh di cloud storage / LFS) ─────────
+model/trashkara_saved_model/
+model/*.keras
+model/*.h5
+model/*.pkl
+
+# ── Dataset ───────────────────────────────────────────────────
+dataset_trashkara/
+data/*.csv       # kalau CSV berisi data sensitif
+
+# ── Python cache ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# ── Virtual environment ───────────────────────────────────────
+venv/
+.venv/
+env/
+
+# ── TensorBoard logs ──────────────────────────────────────────
+logs/
+
+# ── Jupyter / Colab ───────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb             # kalau tidak mau ikut commit
+
+# ── OS files ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── VSCode ────────────────────────────────────────────────────
+.vscode/
+*.code-workspace
+
+# ── Docker ────────────────────────────────────────────────────
+*.tar

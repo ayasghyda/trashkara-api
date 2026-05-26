@@ -1,0 +1,29 @@
+# =============================================================
+#  requirements.txt — TrashKara
+#  Install: pip install -r requirements.txt
+# =============================================================
+
+# ── Deep Learning ─────────────────────────────────────────────
+tensorflow>=2.15.0
+
+# ── API Framework ─────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9      # wajib untuk File upload di FastAPI
+
+# ── AI / Chatbox ──────────────────────────────────────────────
+groq>=0.9.0
+google-generativeai>=0.5.0   # opsional, kalau pakai Gemini
+
+# ── Data & Gambar ─────────────────────────────────────────────
+numpy>=1.26.0
+pandas>=2.2.0
+Pillow>=10.3.0
+scikit-learn>=1.4.0
+
+# ── Utilitas ──────────────────────────────────────────────────
+python-dotenv>=1.0.0         # baca file .env
+pydantic>=2.7.0              # validasi request/response FastAPI
+
+# ── TensorBoard (opsional, hanya untuk AI Engineer) ───────────
+tensorboard>=2.15.0
